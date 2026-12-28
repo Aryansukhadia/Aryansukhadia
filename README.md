@@ -41,4 +41,4 @@
 
 ## Contact
 
-Email: [aryansukhadia@gmail.com](mailto:aryansukhadia@gmail.com) · [LinkedIn](https://www.linkedin.com/in/aryan-sukhadia-336870251/) · [CodeChef](https://www.codechef.com/users/aryansukhadia2)
+Email: [aryansukhadia@gmail.com](mailto:aryansukhadia@gmail.com) · [LinkedIn](https://www.linkedin.com/in/aryan-sukhadia-336870251/) · [CodeChef](https://www.codechef.com/users/aryansukhadia2) · [Portfolio](https://aryansukhadia.github.io/) · [LeetCode](https://leetcode.com/u/aryansukhadia2511/)
